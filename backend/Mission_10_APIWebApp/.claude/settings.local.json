@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /mnt/c/Users/jrdis/source/repos/Mission_10/backend/Mission_10_APIWebApp/Mission_10_APIWebApp && dotnet add package Microsoft.EntityFrameworkCore --version 9.0.3 && dotnet add package Microsoft.EntityFrameworkCore.Sqlite --version 9.0.3 && dotnet add package Microsoft.EntityFrameworkCore.Tools --version 9.0.3)",
+      "Read(//usr/share/dotnet/**)",
+      "Read(//usr/local/share/dotnet/**)",
+      "Read(//usr/**)",
+      "Read(//opt/**)",
+      "Read(//root/.dotnet/**)",
+      "Bash(find / -name dotnet -maxdepth 6 -type f)",
+      "Bash(export PATH=\"$PATH:/mnt/c/Program Files/dotnet\" && dotnet --version)",
+      "Bash(\"/mnt/c/Program Files/dotnet/dotnet.exe\" --version 2>/dev/null || cmd.exe /c \"dotnet --version\" 2>/dev/null)",
+      "Bash(powershell.exe -Command \"dotnet --version\" 2>/dev/null)",
+      "Bash(powershell.exe -Command \"cd 'C:\\\\Users\\\\jrdis\\\\source\\\\repos\\\\Mission_10\\\\backend\\\\Mission_10_APIWebApp\\\\Mission_10_APIWebApp'; dotnet add package Microsoft.EntityFrameworkCore.Sqlite --version 10.0.3\" 2>&1)",
+      "Bash(mkdir -p /mnt/c/Users/jrdis/source/repos/Mission_10/backend/Mission_10_APIWebApp/Mission_10_APIWebApp/Models && mkdir -p /mnt/c/Users/jrdis/source/repos/Mission_10/backend/Mission_10_APIWebApp/Mission_10_APIWebApp/Data)",
+      "Bash(powershell.exe -Command \"cd 'C:\\\\Users\\\\jrdis\\\\source\\\\repos\\\\Mission_10\\\\backend\\\\Mission_10_APIWebApp\\\\Mission_10_APIWebApp'; dotnet build --no-restore 2>&1\" 2>&1)",
+      "Bash(powershell.exe -Command \"cd 'C:\\\\Users\\\\jrdis\\\\source\\\\repos\\\\Mission_10'; npm create vite@latest frontend -- --template react 2>&1\" 2>&1)",
+      "Bash(powershell.exe -Command \"cd 'C:\\\\Users\\\\jrdis\\\\source\\\\repos\\\\Mission_10\\\\frontend'; npm run build 2>&1\" 2>&1)"
+    ]
+  }
+}
